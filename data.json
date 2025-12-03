@@ -1,0 +1,18 @@
+[
+    {
+        "name": "Data1",
+        "email":"data1@email.com"
+    },
+    {
+        "name": "Data2",
+        "email":"data2@email.com"
+    },
+    {
+        "name": "Data3",
+        "email":"data3@email.com"
+    },
+    {
+        "name": "Data4",
+        "email":"data4@email.com"
+    }
+]
